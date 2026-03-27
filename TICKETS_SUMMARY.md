@@ -1,7 +1,7 @@
 # Implementation Tickets - Complete Summary
 
-**Total Tickets:** 19 (5 setup + 7 view events + 3 save + 2 share + 2 remind)  
-**Generated from:** Feature Specs + API Design + Dual Event Sources  
+**Total Tickets:** 20 (5 setup + 1 workflow + 7 view events + 3 save + 2 share + 2 remind)  
+**Generated from:** Feature Specs + API Design + Dual Event Sources + Development Workflow  
 **Last Updated:** 2024-03-30  
 **Data Sources:**
 
@@ -16,6 +16,11 @@
 
 Implementation foundation - **START HERE**  
 Each ticket sets up one part: Git → Frontend → Backend → Database → Tools
+
+### WORKFLOW (1 ticket)
+
+Development process & automation - **Optional but recommended for AI-assisted development**  
+GitHub issue/PR management and feature implementation workflow
 
 ### VIEW EVENTS (7 tickets)
 
@@ -320,6 +325,8 @@ management/dev/tickets/
 │   ├── 003_backend_setup.md
 │   ├── 004_database_setup.md
 │   └── 005_dev_tools_documentation.md
+├── workflow/
+│   └── 001_github_workflow_setup.md ⭐ Optional: AI/Developer workflow guide
 ├── view_events/
 │   ├── 001_backend_database_schema.md
 │   ├── 002_backend_get_events_endpoint.md
