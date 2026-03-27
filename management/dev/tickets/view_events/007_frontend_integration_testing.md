@@ -286,7 +286,7 @@ jobs:
 
 ## Links
 
-- [Feature Spec: View Events](../management/product/5.%20FEATURE_SPEC_View_Events.md)
-- [API Design](../management/product/6.%20API_DESIGN.md)
+- [Feature Spec: View Events](../../pm/product/5.%20FEATURE_SPEC_View_Events.md)
+- [API Design](../../pm/product/6.%20API_DESIGN.md)
 - FRONTEND-VE-003 (API Client)
 - BACKEND-VE-002 (API Endpoint)

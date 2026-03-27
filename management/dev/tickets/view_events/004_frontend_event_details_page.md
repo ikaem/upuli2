@@ -200,6 +200,6 @@ Feature: View Event Details
 
 ## Links
 
-- [Feature Spec: Event Details](../management/product/5b.%20FEATURE_SPEC_Event_Details.md)
-- [User Flows: Discovery](../management/product/3.%20USER_FLOWS.md#flow-1-discovery--browse-main-flow)
-- [API Design](../management/product/6.%20API_DESIGN.md)
+- [Feature Spec: Event Details](../../pm/product/5b.%20FEATURE_SPEC_Event_Details.md)
+- [User Flows: Discovery](../../pm/product/3.%20USER_FLOWS.md#flow-1-discovery--browse-main-flow)
+- [API Design](../../pm/product/6.%20API_DESIGN.md)

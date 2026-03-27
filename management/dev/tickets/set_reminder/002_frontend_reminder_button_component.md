@@ -482,8 +482,8 @@ test('selecting reminder time calls backend', async () => {
 
 ## Links
 
-- [Feature Spec: Set Reminder](../management/product/7.%20FEATURE_SPEC_Set_Reminder.md)
-- [User Flows: Flow 4 - Set Reminder](../management/product/3.%20USER_FLOWS.md#flow-4-set-reminder)
+- [Feature Spec: Set Reminder](../../pm/product/7.%20FEATURE_SPEC_Set_Reminder.md)
+- [User Flows: Flow 4 - Set Reminder](../../pm/product/3.%20USER_FLOWS.md#flow-4-set-reminder)
 - BACKEND-RE-001 (reminder analytics endpoint)
 - FRONTEND-VE-002 (event details page)
 - FRONTEND-VE-003 (API client)

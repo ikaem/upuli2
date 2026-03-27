@@ -80,5 +80,5 @@ CREATE TABLE events (
 
 ## Links
 
-- [Feature Spec: View Events](../management/product/5.%20FEATURE_SPEC_View_Events.md)
-- [API Design - Database Schema](../management/product/6.%20API_DESIGN.md#12-database-schema)
+- [Feature Spec: View Events](../../pm/product/5.%20FEATURE_SPEC_View_Events.md)
+- [API Design - Database Schema](../../pm/product/6.%20API_DESIGN.md#12-database-schema)

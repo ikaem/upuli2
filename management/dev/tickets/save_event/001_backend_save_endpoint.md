@@ -242,6 +242,6 @@ This endpoint is called from:
 
 ## Links
 
-- [Feature Spec: Save Event](../management/product/5.%20FEATURE_SPEC_Save_Event.md)
-- [API Design](../management/product/6.%20API_DESIGN.md#post-apieventsidsave)
+- [Feature Spec: Save Event](../../pm/product/5.%20FEATURE_SPEC_Save_Event.md)
+- [API Design](../../pm/product/6.%20API_DESIGN.md#post-apieventsidsave)
 - BACKEND-VE-001 (database setup)

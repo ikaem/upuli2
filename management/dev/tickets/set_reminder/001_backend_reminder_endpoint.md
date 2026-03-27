@@ -275,6 +275,6 @@ This endpoint is called from:
 
 ## Links
 
-- [Feature Spec: Set Reminder](../management/product/7.%20FEATURE_SPEC_Set_Reminder.md)
-- [API Design](../management/product/6.%20API_DESIGN.md#post-apieventsidreminder)
+- [Feature Spec: Set Reminder](../../pm/product/7.%20FEATURE_SPEC_Set_Reminder.md)
+- [API Design](../../pm/product/6.%20API_DESIGN.md#post-apieventsidreminder)
 - BACKEND-VE-001 (database setup)

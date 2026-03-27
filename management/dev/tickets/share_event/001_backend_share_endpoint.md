@@ -275,6 +275,6 @@ This endpoint is called from:
 
 ## Links
 
-- [Feature Spec: Share Event](../management/product/6.%20FEATURE_SPEC_Share_Event.md)
-- [API Design](../management/product/6.%20API_DESIGN.md#post-apieventsidshare)
+- [Feature Spec: Share Event](../../pm/product/6.%20FEATURE_SPEC_Share_Event.md)
+- [API Design](../../pm/product/6.%20API_DESIGN.md#post-apieventsidshare)
 - BACKEND-VE-001 (database setup)

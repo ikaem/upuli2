@@ -148,5 +148,5 @@ Feature: View Events List
 
 ## Links
 
-- [Feature Spec: View Events](../management/product/5.%20FEATURE_SPEC_View_Events.md)
-- [User Flows: Discovery](../management/product/3.%20USER_FLOWS.md#flow-1-discovery--browse-main-flow)
+- [Feature Spec: View Events](../../pm/product/5.%20FEATURE_SPEC_View_Events.md)
+- [User Flows: Discovery](../../pm/product/3.%20USER_FLOWS.md#flow-1-discovery--browse-main-flow)

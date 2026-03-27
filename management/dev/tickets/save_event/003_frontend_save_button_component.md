@@ -337,8 +337,8 @@ test('clicking saved button unsaves event', async () => {
 
 ## Links
 
-- [Feature Spec: Save Event](../management/product/5.%20FEATURE_SPEC_Save_Event.md)
-- [User Flows: Flow 2 & 3](../management/product/3.%20USER_FLOWS.md#flow-2-save--revisit-saved-event)
+- [Feature Spec: Save Event](../../pm/product/5.%20FEATURE_SPEC_Save_Event.md)
+- [User Flows: Flow 2 & 3](../../pm/product/3.%20USER_FLOWS.md#flow-2-save--revisit-saved-event)
 - FRONTEND-SE-001 (storage service)
 - FRONTEND-VE-002 (event details page)
 - BACKEND-SE-001 (analytics endpoint)

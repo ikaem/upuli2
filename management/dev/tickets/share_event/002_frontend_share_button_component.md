@@ -480,8 +480,8 @@ test('pre-filled message includes event details', () => {
 
 ## Links
 
-- [Feature Spec: Share Event](../management/product/6.%20FEATURE_SPEC_Share_Event.md)
-- [User Flows: Flow 3 - Share](../management/product/3.%20USER_FLOWS.md#flow-3-share-event)
+- [Feature Spec: Share Event](../../pm/product/6.%20FEATURE_SPEC_Share_Event.md)
+- [User Flows: Flow 3 - Share](../../pm/product/3.%20USER_FLOWS.md#flow-3-share-event)
 - BACKEND-SH-001 (share analytics endpoint)
 - FRONTEND-VE-002 (event details page)
 - FRONTEND-VE-003 (API client)

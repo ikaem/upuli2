@@ -95,5 +95,5 @@ Implement the main API endpoint for fetching events list. This endpoint is calle
 
 ## Links
 
-- [API Design: GET /api/events](../management/product/6.%20API_DESIGN.md#5-endpoints)
-- [Feature Spec: View Events](../management/product/5.%20FEATURE_SPEC_View_Events.md)
+- [API Design: GET /api/events](../../pm/product/6.%20API_DESIGN.md#5-endpoints)
+- [Feature Spec: View Events](../../pm/product/5.%20FEATURE_SPEC_View_Events.md)

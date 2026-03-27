@@ -330,5 +330,5 @@ npm run scrape
 ## Links
 
 - [GKC Pula Events](https://www.gkc-pula.hr/hr/dogadjanja/)
-- [API Design: Database Schema](../management/product/6.%20API_DESIGN.md#database-schema)
+- [API Design: Database Schema](../../pm/product/6.%20API_DESIGN.md#database-schema)
 - BACKEND-VE-001 (database setup)

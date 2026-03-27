@@ -286,6 +286,6 @@ npm run scrape:all    # Run both on app startup or schedule
 
 - [INK Raspored (Schedule)](https://www.ink.hr/raspored/)
 - [INK Kontakt](https://www.ink.hr/lokacija-i-kontakt/)
-- [API Design: Database Schema](../management/product/6.%20API_DESIGN.md#database-schema)
+- [API Design: Database Schema](../../pm/product/6.%20API_DESIGN.md#database-schema)
 - BACKEND-VE-001 (database setup)
 - BACKEND-VE-003A (GKC Pula scraper)

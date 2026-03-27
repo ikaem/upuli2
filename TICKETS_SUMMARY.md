@@ -47,7 +47,7 @@ Complete all 5 setup pieces in order. Each depends on previous ones, so follow t
    - Tasks: Git init, .gitignore, root folders, README.md
    - Depends On: None
    - Time: ~15-20 minutes
-   - [File: tickets/setup/001_project_setup.md](tickets/setup/001_project_setup.md)
+   - [File: management/dev/tickets/setup/001_project_setup.md](management/dev/tickets/setup/001_project_setup.md)
 
 2. **SETUP-002** - Frontend Environment (SvelteKit + Vite + TypeScript)
    - Priority: 🔴 CRITICAL (blocks all frontend)
@@ -55,7 +55,7 @@ Complete all 5 setup pieces in order. Each depends on previous ones, so follow t
    - Tasks: SvelteKit setup, TypeScript, Tailwind CSS, ESLint, hot reload
    - Depends On: SETUP-001
    - Time: ~1.5-2 hours
-   - [File: tickets/setup/002_frontend_setup.md](tickets/setup/002_frontend_setup.md)
+   - [File: management/dev/tickets/setup/002_frontend_setup.md](management/dev/tickets/setup/002_frontend_setup.md)
 
 3. **SETUP-003** - Backend Environment (Express + TypeScript)
    - Priority: 🔴 CRITICAL (blocks all backend)
@@ -63,7 +63,7 @@ Complete all 5 setup pieces in order. Each depends on previous ones, so follow t
    - Tasks: Express setup, TypeScript, CORS, ESLint, hot reload
    - Depends On: SETUP-001
    - Time: ~1.5-2 hours
-   - [File: tickets/setup/003_backend_setup.md](tickets/setup/003_backend_setup.md)
+   - [File: management/dev/tickets/setup/003_backend_setup.md](management/dev/tickets/setup/003_backend_setup.md)
 
 4. **SETUP-004** - Database Setup (SQLite + better-sqlite3)
    - Priority: 🔴 CRITICAL (blocks all data persistence)
@@ -71,7 +71,7 @@ Complete all 5 setup pieces in order. Each depends on previous ones, so follow t
    - Tasks: SQLite driver, connection module, database initialization
    - Depends On: SETUP-001, SETUP-003
    - Time: ~1 hour
-   - [File: tickets/setup/004_database_setup.md](tickets/setup/004_database_setup.md)
+   - [File: management/dev/tickets/setup/004_database_setup.md](management/dev/tickets/setup/004_database_setup.md)
 
 5. **SETUP-005** - Development Tools & Documentation
    - Priority: 🟠 HIGH (improves dev experience)
@@ -79,7 +79,7 @@ Complete all 5 setup pieces in order. Each depends on previous ones, so follow t
    - Tasks: Root scripts, env validation, hot reload verification, docs
    - Depends On: SETUP-001, SETUP-002, SETUP-003, SETUP-004
    - Time: ~1-1.5 hours
-   - [File: tickets/setup/005_dev_tools_documentation.md](tickets/setup/005_dev_tools_documentation.md)
+   - [File: management/dev/tickets/setup/005_dev_tools_documentation.md](management/dev/tickets/setup/005_dev_tools_documentation.md)
 
 **Phase 1 Subtotal:** 11 story points, ~5.5-6.5 hours (setup only)
 
@@ -104,7 +104,7 @@ Get real data flowing from web scrapers into database. Starts after all Phase 1 
    - Tasks: Create events table, create indices, write schema SQL
    - Depends On: SETUP-004 (database must be connected)
    - Time: ~1 hour
-   - [File: tickets/view_events/001_backend_database_schema.md](tickets/view_events/001_backend_database_schema.md)
+   - [File: management/dev/tickets/view_events/001_backend_database_schema.md](management/dev/tickets/view_events/001_backend_database_schema.md)
 
 3. **BACKEND-VE-002** - Implement GET /api/events Endpoint
    - Priority: 🔴 CRITICAL
@@ -112,7 +112,7 @@ Get real data flowing from web scrapers into database. Starts after all Phase 1 
    - Tasks: REST endpoint, pagination, sorting, response format
    - Depends On: BACKEND-VE-001
    - Time: ~2-3 hours
-   - [File: tickets/view_events/002_backend_get_events_endpoint.md](tickets/view_events/002_backend_get_events_endpoint.md)
+   - [File: management/dev/tickets/view_events/002_backend_get_events_endpoint.md](management/dev/tickets/view_events/002_backend_get_events_endpoint.md)
 
 4. **BACKEND-VE-003A** - Build Web Scraper for GKC Pula Events
    - Priority: 🔴 CRITICAL (MVP data source #1)
@@ -121,7 +121,7 @@ Get real data flowing from web scrapers into database. Starts after all Phase 1 
    - Depends On: BACKEND-VE-001
    - Time: ~3-4 hours
    - Data Source: https://www.gkc-pula.hr/hr/dogadjanja/ (Library events)
-   - [File: tickets/view_events/006_backend_seed_sample_events.md](tickets/view_events/006_backend_seed_sample_events.md)
+   - [File: management/dev/tickets/view_events/006_backend_seed_sample_events.md](management/dev/tickets/view_events/006_backend_seed_sample_events.md)
 
 5. **BACKEND-VE-003C** - Build Web Scraper for INK Theatre Events
    - Priority: 🔴 CRITICAL (MVP data source #2)
@@ -130,7 +130,7 @@ Get real data flowing from web scrapers into database. Starts after all Phase 1 
    - Depends On: BACKEND-VE-001
    - Time: ~3-4 hours
    - Data Source: https://www.ink.hr/raspored/ (Theatre & performances)
-   - [File: tickets/view_events/006c_backend_scraper_ink_theatre.md](tickets/view_events/006c_backend_scraper_ink_theatre.md)
+   - [File: management/dev/tickets/view_events/006c_backend_scraper_ink_theatre.md](management/dev/tickets/view_events/006c_backend_scraper_ink_theatre.md)
 
 6. **BACKEND-VE-003B** - Initial Scrape & Database Population
    - Priority: 🔴 CRITICAL (MVP launch blocker)
@@ -138,7 +138,7 @@ Get real data flowing from web scrapers into database. Starts after all Phase 1 
    - Tasks: Run both scrapers, verify 50-80 events in database, validate data quality
    - Depends On: BACKEND-VE-003A, BACKEND-VE-003C
    - Time: ~30 minutes
-   - [File: tickets/view_events/006b_backend_initial_scrape.md](tickets/view_events/006b_backend_initial_scrape.md)
+   - [File: management/dev/tickets/view_events/006b_backend_initial_scrape.md](management/dev/tickets/view_events/006b_backend_initial_scrape.md)
 
 ---
 
@@ -152,7 +152,7 @@ Build UI to display real scraped events.
    - Tasks: HTTP functions for all endpoints, error handling, TypeScript types
    - Depends On: BACKEND-VE-002
    - Time: ~1.5 hours
-   - [File: tickets/view_events/005_frontend_api_client.md](tickets/view_events/005_frontend_api_client.md)
+   - [File: management/dev/tickets/view_events/005_frontend_api_client.md](management/dev/tickets/view_events/005_frontend_api_client.md)
 
 7. **FRONTEND-VE-001** - Create Events List Component
    - Priority: 🔴 CRITICAL
@@ -160,7 +160,7 @@ Build UI to display real scraped events.
    - Tasks: Event list UI, event cards, scrolling, responsive design
    - Depends On: BACKEND-VE-003B (has data), FRONTEND-VE-003
    - Time: ~2-3 hours
-   - [File: tickets/view_events/003_frontend_events_list_component.md](tickets/view_events/003_frontend_events_list_component.md)
+   - [File: management/dev/tickets/view_events/003_frontend_events_list_component.md](management/dev/tickets/view_events/003_frontend_events_list_component.md)
 
 8. **FRONTEND-VE-002** - Create Event Details Component
    - Priority: 🔴 CRITICAL
@@ -168,7 +168,7 @@ Build UI to display real scraped events.
    - Tasks: Details page, event info display, action buttons
    - Depends On: FRONTEND-VE-001, FRONTEND-VE-003
    - Time: ~2-3 hours
-   - [File: tickets/view_events/004_frontend_event_details_page.md](tickets/view_events/004_frontend_event_details_page.md)
+   - [File: management/dev/tickets/view_events/004_frontend_event_details_page.md](management/dev/tickets/view_events/004_frontend_event_details_page.md)
 
 9. **FRONTEND-VE-004** - Integration Testing
    - Priority: 🟠 HIGH
@@ -176,7 +176,7 @@ Build UI to display real scraped events.
    - Tasks: Unit tests, integration tests, E2E tests, performance verification
    - Depends On: FRONTEND-VE-001, FRONTEND-VE-002, BACKEND-VE-003B (with data)
    - Time: ~2-3 hours
-   - [File: tickets/view_events/007_frontend_integration_testing.md](tickets/view_events/007_frontend_integration_testing.md)
+   - [File: management/dev/tickets/view_events/007_frontend_integration_testing.md](management/dev/tickets/view_events/007_frontend_integration_testing.md)
 
 **Checkpoint:** At this point, View Events MVP is complete. Users can see real events from GKC Pula library, click to details, and view full information.
 
@@ -193,7 +193,7 @@ Users can bookmark events to come back later.
 - Tasks: localStorage service, save/unsave/check saved functions
 - Depends On: FRONTEND-VE-003
 - Time: ~1.5 hours
-- [File: tickets/save_event/002_frontend_storage_service.md](tickets/save_event/002_frontend_storage_service.md)
+- [File: management/dev/tickets/save_event/002_frontend_storage_service.md](management/dev/tickets/save_event/002_frontend_storage_service.md)
 
 11. **FRONTEND-SE-002** - Create Save Event Button Component
 
@@ -202,7 +202,7 @@ Users can bookmark events to come back later.
 - Tasks: Save button UI, state management, toast notifications
 - Depends On: FRONTEND-SE-001, FRONTEND-VE-002
 - Time: ~1.5 hours
-- [File: tickets/save_event/003_frontend_save_button_component.md](tickets/save_event/003_frontend_save_button_component.md)
+- [File: management/dev/tickets/save_event/003_frontend_save_button_component.md](management/dev/tickets/save_event/003_frontend_save_button_component.md)
 
 12. **BACKEND-SE-001** - Implement POST /api/events/:id/save Endpoint
 
@@ -211,7 +211,7 @@ Users can bookmark events to come back later.
 - Tasks: Save tracking endpoint, database table, validation
 - Depends On: BACKEND-VE-001
 - Time: ~1 hour
-- [File: tickets/save_event/001_backend_save_endpoint.md](tickets/save_event/001_backend_save_endpoint.md)
+- [File: management/dev/tickets/save_event/001_backend_save_endpoint.md](management/dev/tickets/save_event/001_backend_save_endpoint.md)
 
 **Checkpoint:** Users can now save events for later.
 
@@ -228,7 +228,7 @@ Enable viral growth through sharing.
 - Tasks: Share tracking endpoint, platform validation, analytics
 - Depends On: BACKEND-VE-001
 - Time: ~1 hour
-- [File: tickets/share_event/001_backend_share_endpoint.md](tickets/share_event/001_backend_share_endpoint.md)
+- [File: management/dev/tickets/share_event/001_backend_share_endpoint.md](management/dev/tickets/share_event/001_backend_share_endpoint.md)
 
 14. **FRONTEND-SH-001** - Create Share Event Button Component
 
@@ -237,7 +237,7 @@ Enable viral growth through sharing.
 - Tasks: Share modal, platform options (WhatsApp/Facebook/SMS/Copy), pre-filled messages
 - Depends On: FRONTEND-VE-003, BACKEND-SH-001
 - Time: ~2-3 hours
-- [File: tickets/share_event/002_frontend_share_button_component.md](tickets/share_event/002_frontend_share_button_component.md)
+- [File: management/dev/tickets/share_event/002_frontend_share_button_component.md](management/dev/tickets/share_event/002_frontend_share_button_component.md)
 
 **Checkpoint:** Users can now share events on WhatsApp, Facebook, SMS, or copy links.
 
@@ -254,7 +254,7 @@ Increase engagement with timely reminders.
 - Tasks: Reminder tracking endpoint, time options validation, analytics
 - Depends On: BACKEND-VE-001
 - Time: ~1 hour
-- [File: tickets/set_reminder/001_backend_reminder_endpoint.md](tickets/set_reminder/001_backend_reminder_endpoint.md)
+- [File: management/dev/tickets/set_reminder/001_backend_reminder_endpoint.md](management/dev/tickets/set_reminder/001_backend_reminder_endpoint.md)
 
 16. **FRONTEND-RE-001** - Create Set Reminder Button Component
 
@@ -263,7 +263,7 @@ Increase engagement with timely reminders.
 - Tasks: Reminder modal, Web Notification API integration, time scheduling
 - Depends On: FRONTEND-VE-003, BACKEND-RE-001
 - Time: ~2-3 hours
-- [File: tickets/set_reminder/002_frontend_reminder_button_component.md](tickets/set_reminder/002_frontend_reminder_button_component.md)
+- [File: management/dev/tickets/set_reminder/002_frontend_reminder_button_component.md](management/dev/tickets/set_reminder/002_frontend_reminder_button_component.md)
 
 **Checkpoint:** MVP complete! All MUST HAVE and SHOULD HAVE features implemented.
 
@@ -313,17 +313,22 @@ Increase engagement with timely reminders.
 ## 📁 Ticket File Structure
 
 ```
-tickets/
+management/dev/tickets/
 ├── setup/
-│   └── 001_project_setup.md ⭐ START HERE
+│   ├── 001_project_setup.md ⭐ START HERE
+│   ├── 002_frontend_setup.md
+│   ├── 003_backend_setup.md
+│   ├── 004_database_setup.md
+│   └── 005_dev_tools_documentation.md
 ├── view_events/
 │   ├── 001_backend_database_schema.md
 │   ├── 002_backend_get_events_endpoint.md
 │   ├── 003_frontend_events_list_component.md
 │   ├── 004_frontend_event_details_page.md
 │   ├── 005_frontend_api_client.md
-│   ├── 006_backend_seed_sample_events.md ⭐ NOW: Web Scraper (GKC Pula)
-│   ├── 006b_backend_initial_scrape.md ⭐ NOW: Run scraper for MVP data
+│   ├── 006_backend_seed_sample_events.md ⭐ Web Scraper (GKC Pula)
+│   ├── 006b_backend_initial_scrape.md ⭐ Run both scrapers for MVP data
+│   ├── 006c_backend_scraper_ink_theatre.md ⭐ Web Scraper (INK Theatre)
 │   └── 007_frontend_integration_testing.md
 ├── save_event/
 │   ├── 001_backend_save_endpoint.md

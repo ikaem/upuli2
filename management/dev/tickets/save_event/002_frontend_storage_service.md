@@ -316,6 +316,6 @@ This service is used by:
 
 ## Links
 
-- [Feature Spec: Save Event](../management/product/5.%20FEATURE_SPEC_Save_Event.md)
+- [Feature Spec: Save Event](../../pm/product/5.%20FEATURE_SPEC_Save_Event.md)
 - BACKEND-SE-001 (save analytics endpoint)
 - FRONTEND-VE-003 (API client)
